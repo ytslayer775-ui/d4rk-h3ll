@@ -1,12 +1,16 @@
 # D4RK-H3LL
 
-Terminal diagnostics toolkit written in Python.
+Python terminal menu for local device and network diagnostics.
+
+## Requirements
+- Python 3
+- Termux
 
 ## Run
 python d4rk.py
 
-## Requirements
-Python 3 and Termux or another compatible terminal.
+The local port audit targets only 127.0.0.1.
+Optional tools are detected when available.
 
 ## License
 MIT
